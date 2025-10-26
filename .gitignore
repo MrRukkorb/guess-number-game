@@ -1,0 +1,14 @@
+# Visual Studio
+*.sln
+*.vcxproj
+*.filters
+*.user
+
+# Сборка
+build/
+*.exe
+zadanie_3
+
+# Объектные файлы
+*.o
+*.obj
